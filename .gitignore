@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Test / tooling caches ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- Editor / OS cruft ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Data: never commit captures ---
+# Packet captures can be large and, in a research/enclave context, may contain
+# sensitive or CUI-adjacent traffic. Keep them out of the repo by default.
+*.pcap
+*.pcapng
+*.cap
+data/
